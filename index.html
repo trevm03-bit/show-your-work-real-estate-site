@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Show Your Work — The AI Verification Playbook for Real Estate Agents</title>
+<meta name="description" content="Teaches real estate agents the 4-question method to catch AI errors in comps, schedules, forecasts, and disclosure summaries before they reach an MLS listing or a client's inbox." />
+<meta name="robots" content="index,follow" />
+<!--
+  Live product, published 2026-08-11: https://trevster64.gumroad.com/l/showyourwork-realestate
+  Built from 00-positioning-and-decision.md and 01-session-script.md, reviewed against
+  05-review-findings-and-fixes.md. Deployed 2026-08-12 via GitHub Pages from
+  github.com/trevm03-bit/show-your-work-real-estate-site (source: ../Show Your Work - Real
+  Estate/production-assets/landing-page.html -- edit there and redeploy, this is the published copy).
+-->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --teal:#2dd4bf; --teal-d:#0d9488; --bg:#05060a; --card:#0f1420; --ink:#e8eaf2; --muted:#94a3b8; --amber:#f59e0b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Poppins',system-ui,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  a { color:inherit; }
+  .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+  header { position:sticky; top:0; background:rgba(5,6,10,.9); backdrop-filter:blur(8px); border-bottom:1px solid #1e293b; z-index:10; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { font-weight:800; color:var(--teal); text-decoration:none; }
+  .cta-btn { background:var(--teal); color:#05060a; font-weight:800; padding:10px 20px; border-radius:999px; text-decoration:none; font-size:14px; }
+  .kicker { display:inline-block; font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--teal); background:rgba(45,212,191,.1); padding:5px 12px; border-radius:999px; margin-bottom:18px; }
+  h1 { font-size:2.4rem; font-weight:800; line-height:1.15; margin:0 0 18px; }
+  h1 span { color:var(--teal); }
+  .lede { color:var(--muted); font-size:1.1rem; max-width:640px; margin:0 0 28px; }
+  .hero { padding:64px 0 40px; text-align:center; }
+  .hero .lede { margin-left:auto; margin-right:auto; }
+  .stat-strip { display:flex; justify-content:center; gap:32px; flex-wrap:wrap; margin:32px 0; color:var(--muted); font-size:14px; }
+  .stat-strip b { color:var(--ink); display:block; font-size:1.6rem; font-weight:800; }
+  section { padding:48px 0; border-top:1px solid #1e293b; }
+  h2 { font-size:1.6rem; font-weight:800; text-align:center; margin:0 0 12px; }
+  .center-lede { text-align:center; color:var(--muted); max-width:600px; margin:0 auto 32px; }
+  .grid4 { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  @media (max-width:640px){ .grid4{grid-template-columns:1fr;} .hero{padding:44px 0 28px;} h1{font-size:1.9rem;} }
+  .card { background:var(--card); border:1px solid #1e293b; border-radius:12px; padding:20px 22px; }
+  .card .letter { display:inline-flex; width:26px; height:26px; align-items:center; justify-content:center; background:var(--teal-d); color:#fff; font-weight:800; border-radius:7px; margin-bottom:10px; font-size:13px; }
+  .card h3 { margin:0 0 6px; font-size:1.05rem; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+  .scenario { display:flex; gap:16px; padding:18px 0; border-bottom:1px solid #1e293b; }
+  .scenario:last-child { border-bottom:none; }
+  .num { flex:none; width:34px; height:34px; border-radius:8px; background:rgba(45,212,191,.12); color:var(--teal); font-weight:800; display:flex; align-items:center; justify-content:center; }
+  .scenario h3 { margin:0 0 4px; font-size:1.05rem; }
+  .scenario p { margin:0; color:var(--muted); font-size:14px; }
+  .scenario .gap { color:var(--amber); font-weight:700; }
+  .price-card { background:var(--card); border:1px solid #1e293b; border-radius:16px; padding:36px; text-align:center; max-width:480px; margin:0 auto; }
+  .price { font-size:3rem; font-weight:800; color:var(--teal); }
+  .price-card ul { list-style:none; padding:0; margin:20px 0; text-align:left; color:var(--muted); font-size:14px; }
+  .price-card li { padding:6px 0; }
+  .price-card li:before { content:"✓ "; color:var(--teal); font-weight:800; }
+  footer { padding:32px 0 60px; color:#64748b; font-size:12px; text-align:center; }
+  footer p { max-width:640px; margin:0 auto 8px; }
+  .disclaimer { background:var(--card); border:1px solid #1e293b; border-radius:10px; padding:16px 20px; font-size:12.5px; color:var(--muted); margin-top:40px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" class="brand">SHOW YOUR WORK</a>
+    <a href="https://trevster64.gumroad.com/l/showyourwork-realestate" class="cta-btn">Get it — $49</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="border-top:none;">
+    <div class="wrap">
+      <span class="kicker">Real Estate Edition · By Pixels &amp; Pages Co.</span>
+      <h1>Most AI courses teach you to go faster.<br><span>This one teaches you what to check first.</span></h1>
+      <p class="lede">A 90-minute self-paced course that gives real estate agents a 4-question method to catch AI errors in comps, schedules, forecasts, and disclosure summaries — before a wrong number reaches an MLS listing or a client's inbox.</p>
+      <a href="https://trevster64.gumroad.com/l/showyourwork-realestate" class="cta-btn" style="padding:14px 32px; font-size:16px;">Get the full playbook — $49</a>
+      <div class="stat-strip">
+        <div><b>82%</b>of agents already use AI tools</div>
+        <div><b>63%</b>say accuracy is their #1 concern</div>
+        <div><b>4</b>questions, any AI tool, every scenario</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>The S.H.O.W. Method</h2>
+      <p class="center-lede">Four questions, about fifteen seconds each, that turn "trust the AI" into "verify the AI" — works in ChatGPT, Claude, or anything else you already pay for.</p>
+      <div class="grid4">
+        <div class="card"><span class="letter">S</span><h3>Source</h3><p>What did you base this on — data I gave you, general knowledge, or your own estimate?</p></div>
+        <div class="card"><span class="letter">H</span><h3>How</h3><p>Walk me through your method, step by step, before you give me the final number.</p></div>
+        <div class="card"><span class="letter">O</span><h3>Odds</h3><p>On a scale of 1 to 10, how confident are you — and what's the biggest reason you could be wrong?</p></div>
+        <div class="card"><span class="letter">W</span><h3>Weak spot</h3><p>Now argue the other side. What's the strongest case that this answer is wrong?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Four real scenarios. Four different failure shapes.</h2>
+      <p class="center-lede">Watch the method catch a real, specific AI error in each one — not a hypothetical warning, an actual wrong number.</p>
+      <div>
+        <div class="scenario"><div class="num">1</div><div><h3>Pricing — the CMA</h3><p>An AI comp recommendation leans on an <em>active listing</em> mistaken for a closed sale — a <span class="gap">$28,000</span> gap between the confident first answer and the defensible one.</p></div></div>
+        <div class="scenario"><div class="num">2</div><div><h3>Scheduling — the Saturday handoff</h3><p>A "tidy" AI schedule silently drops a 25-minute drive from its own cushion math — arriving <span class="gap">2 minutes late</span> to your own open house.</p></div></div>
+        <div class="scenario"><div class="num">3</div><div><h3>Forecasting — the Q4 pipeline</h3><p>A GCI forecast treats a verbal offer the same as a signed contract — overstating your real quarter by <span class="gap">~$19,500</span>.</p></div></div>
+        <div class="scenario"><div class="num">4</div><div><h3>Disclosures — the summary</h3><p>A client-ready AI summary reads perfectly and quietly omits a <span class="gap">$2,400</span> HOA special assessment.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Get the full playbook</h2>
+      <div class="price-card">
+        <div class="price">$49</div>
+        <p style="color:var(--muted); margin:4px 0 0;">One-time. Yours forever, including updates.</p>
+        <ul>
+          <li>Full 90-minute self-paced video course</li>
+          <li>The S.H.O.W. method, taught live on 4 real scenarios</li>
+          <li>One-page cheat sheet — every prompt, word for word</li>
+          <li>A method that works in any AI tool, on any task</li>
+        </ul>
+        <a href="https://trevster64.gumroad.com/l/showyourwork-realestate" class="cta-btn" style="display:block; padding:14px; font-size:16px;">Get it — $49</a>
+      </div>
+
+      <div class="disclaimer">
+        Every dollar figure, address, and disclosure fact shown in this course is fabricated for teaching purposes — none of it is advice for an actual transaction. Course examples are illustrative only; always verify against your MLS, county records, your CRM, and your brokerage's compliance policy. Scenario 4 involves disclosure/contract material and is not legal advice — always follow your brokerage's compliance and E&amp;O procedures.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Pixels &amp; Pages Co. · Show Your Work is an independent educational product and is not affiliated with, endorsed by, or sponsored by the National Association of REALTORS®, OpenAI, or Anthropic.</p>
+    <p>ChatGPT is a trademark of OpenAI. Claude is a trademark of Anthropic PBC. Course narration produced using AI voice synthesis.</p>
+  </div>
+</footer>
+
+</body></html>
